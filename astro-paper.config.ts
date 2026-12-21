@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
     author: "トモヒロ", // 英語なら "Tomohiro"
     profile: "https://useless-blog.netlify.app/",
     ogImage: "default-og.jpg",
-    lang: "en",
+    lang: "ja",
     timezone: "Asia/Tokyo",
     dir: "ltr",
   },
